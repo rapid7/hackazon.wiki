@@ -1,3 +1,5 @@
+![Hackazon logo](https://github.com/rapid7/hackazon/blob/master/web/images/Hackazon.png?raw=true)
+
 # Hackazon installation
 1. Checkout the code
 2. Set DOCUMENT_ROOT directory to /web. Make sure that htaccess and REWRITE support is enabled.
