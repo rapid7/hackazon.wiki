@@ -86,6 +86,6 @@ chown -R www-data:www-data /var/www/hackazon
 
 ## Open in browser
 
-[http://hackazone.lc](http://hackazone.lc)
+http://yoursitename/install
 
 That's it!
