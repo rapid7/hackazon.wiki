@@ -5,6 +5,19 @@
 4. Change settings for DB connection in the /assets/config/db.php
 5. Open http://yoursitename/install
 
+## Features
+* REST Support - http://www.w3.org/2001/sw/wiki/REST
+* GWT Support - http://www.gwtproject.org
+* AJAX and Standard HTTP Requests are Supported
+
+## Technical Details
+* Web Server – Apache 2.0
+* PHP Version – 5.4
+* DB – MySQL 5.5 with InnoDB Support
+* PHP Framework – http://phpixie.com/
+* JS – http://jquery.com/ & http://knockoutjs.com/
+* CSS – http://getbootstrap.com/
+
 ## Code structure:
 ```
 .
@@ -17,6 +30,7 @@
 ├── subprojects
 ├── vendor
 └── web
+
 
 9 directories
 ```
