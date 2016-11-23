@@ -1,5 +1,7 @@
 ![Hackazon logo](https://github.com/rapid7/hackazon/blob/master/web/images/Hackazon.png?raw=true)
 
+You can also follow the [pdf version](https://community.rapid7.com/servlet/JiveServlet/downloadBody/3452-102-3-8267/Hackazon_User%27s_Guide.pdf)
+
 # Hackazon installation
 1. Checkout the code
 2. Set DOCUMENT_ROOT directory to /web. Make sure that htaccess and REWRITE support is enabled.
