@@ -107,3 +107,6 @@ chown -R www-data:www-data /var/www/hackazon
 http://yoursitename/install
 
 That's it!
+
+## More help here 
+https://community.rapid7.com/thread/9330
