@@ -112,7 +112,7 @@ That's it!
 https://community.rapid7.com/thread/9330
 
 ## You can find OVA file (VMWare image) with installed Hackazon web application by the url
-https://drive.google.com/open?id=0B7KzT3FP4YOoZThKN0F4UGhZNEU
+https://drive.google.com/open?id=0B7KzT3FP4YOoRkp6empQQi1WTXM
 
 OS: 
 hackazon/hackazon
