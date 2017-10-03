@@ -117,6 +117,6 @@ https://drive.google.com/open?id=0B7KzT3FP4YOoZThKN0F4UGhZNEU
 OS: 
 hackazon/hackazon
 
-MySQL: root/hackazon
+MySQL: hackazon/hackazon
 
 Web app: admin/hackazon  
