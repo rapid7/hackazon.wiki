@@ -114,15 +114,9 @@ https://community.rapid7.com/thread/9330
 ## You can find OVA file (VMWare image) with installed Hackazon web application by the url
 https://drive.google.com/open?id=0B7KzT3FP4YOoZThKN0F4UGhZNEU
 
-Credentials:
-OS
-U: hackazon
-P: hackazon
+OS: 
+hackazon/hackazon
 
-MySQL 
-U: root
-P: hackazon
+MySQL: root/hackazon
 
-Web app:
-U: admin
-P: hackazon  
+Web app: admin/hackazon  
