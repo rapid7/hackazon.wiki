@@ -45,6 +45,7 @@ cp /assets/config/db.sample.php /assets/config/db.php
 # COPY THIS!
 type in /etc/hosts - 127.0.0.1 hackazon.lc
 
+```
 <VirtualHost *:80>
 	ServerName hackazon.lc
 
@@ -62,6 +63,7 @@ type in /etc/hosts - 127.0.0.1 hackazon.lc
 		Allow from all
 	</Directory>
 </VirtualHost>
+```
 
 # Save file and type in terminal
 
@@ -74,6 +76,6 @@ chown -R www-data:www-data /var/www/hackazon
 
 # Open in browser 
 
-hackazone.lc
+hackazon.lc
 
 That's it!
