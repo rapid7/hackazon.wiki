@@ -41,11 +41,14 @@ You can also follow the [pdf version](https://community.rapid7.com/servlet/JiveS
 
 ## Install composer.phar in /var/www/hackazon
 ```bash
-php composer.phar install -o --prefer-dist
+# Install manual dependencies, apt example below
+apt install php-xml php-bcmath
 
-'Warning: This development build of composer is over 30 days old...'
-
+# First update composer.phar
 php composer.phar self-update
+
+# Then install dependencies
+php composer.phar install -o --prefer-dist
 ```
 
 ## Enable php_rewrite mod
